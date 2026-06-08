@@ -16,7 +16,7 @@ Once installed, the add-on is activated from the LUnit `Tools → Reporting…` 
 
 ## Configuration
 
-Open the Reporting configuration dialog and click **Configure** to select which VIs to measure. The selection is saved as a text file named `coverage_include.txt`.
+Open the Reporting configuration dialog (from the LUnit `Tools → Reporting…` menu) and click **Configure** to select which VIs to measure. The selection is saved as a text file named `coverage_include.txt`.
 
 The location of `coverage_include.txt` is derived from the location of the test case classes and cannot be changed. This ensures the file can be found even when LUnit is invoked from the CLI outside the context of a project.
 
