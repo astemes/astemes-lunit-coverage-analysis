@@ -26,6 +26,10 @@ The location of `coverage_include.txt` is derived from the location of the test 
 
 When enabled in the configuration dialog, a result view shows coverage as a percentage for each measured VI, laid out in the project tree. VIs can be opened by double-clicking them in the view.
 
+## Result interpretation
+
+The toolkit leans on the LabVIEW internal coverage analysis functions. It requires that debugging is enabled for the VIs to be measures. To learn how to interpret the coverage results, please see the NI official [documentation](https://www.ni.com/docs/en-US/bundle/labview-unit-test-framework-toolkit/page/code-coverage.html).
+
 ## XML report (CI integration)
 
 The add-on can generate a Cobertura XML report that can be consumed by most common CI systems (Jenkins, GitHub Actions, GitLab CI, and others that support the Cobertura format).
