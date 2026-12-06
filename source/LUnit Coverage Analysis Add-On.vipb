@@ -1,4 +1,4 @@
-<VI_Package_Builder_Settings Version="2020.1" Created_Date="2026-04-07 15:14:41" Modified_Date="2026-04-17 20:56:36" Creator="AntonSundqvist" Comments="" ID="5e701398e6cdf63c9a3d46a7d2c37404">
+<VI_Package_Builder_Settings Version="2020.1" Created_Date="2026-04-07 15:14:41" Modified_Date="2026-12-06 20:22:18" Creator="AntonSundqvist" Comments="" ID="257043c3e3474f171434069084d69005">
   <Library_General_Settings>
     <Package_File_Name>Astemes_lib_LUnit_Coverage_Analysis_Add_On</Package_File_Name>
     <Library_Version>1.0.0.1</Library_Version>
@@ -14,6 +14,8 @@
     <Product_Name>LUnit Coverage Analysis Add-On</Product_Name>
     <Was_Built>true</Was_Built>
     <Target>LabVIEW</Target>
+    <Package_LabVIEW_Save_Version>false</Package_LabVIEW_Save_Version>
+    <LabVIEW_Save_Version/>
   </Library_General_Settings>
   <Advanced_Settings>
     <Package_Dependencies>
@@ -38,7 +40,7 @@ The add-on also enables report genration using the Cobertura xml format.</Descri
       <Copyright/>
       <Packager>Anton Sundqvist</Packager>
       <URL/>
-      <Release_Notes>First release of code coverage analysis tools throug separate add-on.</Release_Notes>
+      <Release_Notes>Fix handling of paths when installed inside lvpm venv.</Release_Notes>
     </Description>
     <Destinations>
       <Toolkit_VIs>
